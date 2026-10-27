@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".3" stop-color="#a9afb2"/>
+    <stop offset=".55" stop-color="#3a3e40"/>
+    <stop offset=".8" stop-color="#7c8285"/>
+    <stop offset="1" stop-color="#d6dadc"/>
+  </linearGradient>
+  <radialGradient id="body" cx=".5" cy=".35" r=".75">
+    <stop offset="0" stop-color="#1c1f20" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#040505" stop-opacity="0.82"/>
+  </radialGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".12"/>
+    <stop offset=".45" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ico" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".5" stop-color="#c9cfd3"/>
+    <stop offset="1" stop-color="#6d7479"/>
+  </linearGradient>
+  <radialGradient id="bolt" cx=".35" cy=".3" r=".8">
+    <stop offset="0" stop-color="#f0f2f2"/>
+    <stop offset=".45" stop-color="#8a9092"/>
+    <stop offset="1" stop-color="#2a2d2e"/>
+  </radialGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="2" fill="#3fb84a" opacity=".18"/>
+  </pattern>
+  <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff2a8"/><stop offset=".5" stop-color="#ffaa18"/><stop offset="1" stop-color="#b85a00"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="4"/>
+  </filter>
+  <filter id="iglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="b"/>
+    <feFlood flood-color="#c9cfd3" flood-opacity="0.65"/>
+    <feComposite in2="b" operator="in" result="g"/>
+    <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs><g transform="translate(80.0,80.0) scale(1.0) translate(-80.0,-80.0)">
+  <clipPath id="cp"><path d="M46.0,26.0 L114.0,26.0 L134.0,46.0 L134.0,114.0 L114.0,134.0 L46.0,134.0 L26.0,114.0 L26.0,46.0 Z"/></clipPath>
+  <path d="M46.0,26.0 L114.0,26.0 L134.0,46.0 L134.0,114.0 L114.0,134.0 L46.0,134.0 L26.0,114.0 L26.0,46.0 Z" fill="none" stroke="#c9cfd3" stroke-width="10" opacity="0.22" filter="url(#glow)"/>
+  <path d="M46.0,26.0 L114.0,26.0 L134.0,46.0 L134.0,114.0 L114.0,134.0 L46.0,134.0 L26.0,114.0 L26.0,46.0 Z" fill="url(#body)"/>
+  <rect width="100%" height="100%" fill="url(#scan)" clip-path="url(#cp)"/>
+  <path d="M46.0,26.0 L114.0,26.0 L134.0,46.0 L134.0,114.0 L114.0,134.0 L46.0,134.0 L26.0,114.0 L26.0,46.0 Z" fill="url(#sheen)"/>
+  <path d="M50.0,36.0 L110.0,36.0 L124.0,50.0 L124.0,110.0 L110.0,124.0 L50.0,124.0 L36.0,110.0 L36.0,50.0 Z" fill="none" stroke="#3fb84a" stroke-width="1.6" opacity="0.6"/>
+  <path d="M46.0,26.0 L114.0,26.0 L134.0,46.0 L134.0,114.0 L114.0,134.0 L46.0,134.0 L26.0,114.0 L26.0,46.0 Z" fill="none" stroke="#0b0c0c" stroke-width="9" stroke-linejoin="miter"/>
+  <path d="M46.0,26.0 L114.0,26.0 L134.0,46.0 L134.0,114.0 L114.0,134.0 L46.0,134.0 L26.0,114.0 L26.0,46.0 Z" fill="none" stroke="url(#rim)" stroke-width="6" stroke-linejoin="miter"/>
+  <path d="M46.0,26.0 L114.0,26.0 L134.0,46.0 L134.0,114.0 L114.0,134.0 L46.0,134.0 L26.0,114.0 L26.0,46.0 Z" fill="none" stroke="#ffffff" stroke-width="1" opacity=".35"/><g transform="translate(28.0,80.0)"><circle r="9.6" fill="#ffaa18" opacity=".35" filter="url(#glow)"/><rect x="-9.2" y="-6.8" width="18.4" height="13.6" rx="2" fill="#111" stroke="url(#rim)" stroke-width="1.4"/><rect x="-7.2" y="-4.8" width="14.4" height="9.6" rx="1.2" fill="url(#lamp)"/><rect x="-5.7" y="-3.8" width="6.5" height="2.9" fill="#fff" opacity=".7"/></g><g transform="translate(132.0,80.0)"><circle r="9.6" fill="#ffaa18" opacity=".35" filter="url(#glow)"/><rect x="-9.2" y="-6.8" width="18.4" height="13.6" rx="2" fill="#111" stroke="url(#rim)" stroke-width="1.4"/><rect x="-7.2" y="-4.8" width="14.4" height="9.6" rx="1.2" fill="url(#lamp)"/><rect x="-5.7" y="-3.8" width="6.5" height="2.9" fill="#fff" opacity=".7"/></g><g transform="translate(80.0,80.0) scale(.95)" filter="url(#iglow)"><rect x="-20" y="-26" width="14" height="52" fill="url(#ico)" stroke="#0b0c0c" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="6" y="-26" width="14" height="52" fill="url(#ico)" stroke="#0b0c0c" stroke-width="2.4" stroke-linejoin="round"/></g></g></svg>

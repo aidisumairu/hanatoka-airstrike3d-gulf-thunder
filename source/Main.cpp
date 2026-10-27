@@ -1,5 +1,6 @@
 /*
-*	AirStrike 3D II: Gulf Thunder: the title's description (supported versions by their archives' SHA-1) on the AirStrike module.
+*	AirStrike 3D II: Gulf Thunder: the title's description (supported versions by their archives' SHA-1; their data files,
+*	files-*.inc, set up a zip in any layout) on the AirStrike module.
 */
 
 #include "airstrike/game/AirStrikeGame.h"
@@ -42,12 +43,14 @@ namespace
 			{ "Sam", 100000, 1 }, { "Jennifer", 75000, 1 }, { "Turner", 50000, 1 }, { "Linda", 30000, 0 } };
 		title.mHelicopterNames = { "Red Hawk", "Sky Keeper", "Steel Falcon" };
 		// The radio talk, the information pages and the game's end are read from the player's executable
-		title.mExecutable = { "AirStrike3D II - Gulf.exe", "d503799a2f68570229d90510bca62cb29d452ad2" };
+		title.mExecutable = { "AirStrike3D II - Gulf.exe", "d503799a2f68570229d90510bca62cb29d452ad2", 655360 };
 		title.mVersions.push_back({ "2.71", {
 			{ "data/pak0.apk", "5d753a380ffbc4c813d95bf7b60f66b824b67008" },
 			{ "data/pak1.apk", "e592d9dfc46d24646964da9ce6e24cfe0261298d" },
 			{ "data/pak2.apk", "7ef33bd80560802bac33c7cf51e2dc9bf65b7db2" },
-			{ "data/pak4.apk", "35ae7ec9218f73b6b0ac7b7d9516ccd437294e58" } } });
+			{ "data/pak4.apk", "35ae7ec9218f73b6b0ac7b7d9516ccd437294e58" } }, {
+#include "files-2.71.inc"
+			} });
 		return title;
 	}
 }
