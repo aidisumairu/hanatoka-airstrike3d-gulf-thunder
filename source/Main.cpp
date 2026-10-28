@@ -9,6 +9,11 @@
 #include <string>
 
 
+namespace hanatoka::embedded
+{
+	std::vector<std::span<const uint8_t>> touchArt();		// source/gulfthunder_touch_ui/svg (hanatoka_embed_touch_art)
+}
+
 namespace
 {
 	hanatoka::airstrike::AirStrikeTitle makeTitle()
@@ -17,7 +22,7 @@ namespace
 		title.mInfo.mName = "AirStrike 3D II: Gulf Thunder";
 		title.mInfo.mOrganization = "Hanatoka";
 		title.mInfo.mFolderName = "airstrike3d-gulf-thunder";
-		title.mInfo.mVersion = "0.1.0";
+		title.mInfo.mVersion = "1.0.0";
 		title.mEngine = hanatoka::airstrike::EngineVersion::AirStrike3DII;
 		title.mLogoImage = "gfx\\logo.tga";
 		// The starting upgrades per start level (G_StartingUpgrades 0x412320, the table at 0x489bc0: 24 rows, the last 19
@@ -51,6 +56,7 @@ namespace
 			{ "data/pak4.apk", "35ae7ec9218f73b6b0ac7b7d9516ccd437294e58" } }, {
 #include "files-2.71.inc"
 			} });
+		title.mTouchArt = hanatoka::embedded::touchArt();
 		return title;
 	}
 }
